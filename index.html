@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Picture</title>
+<style>
+body{margin:0;background:black;display:flex;justify-content:center;align-items:center;height:100vh;}
+img{max-width:100%;max-height:100%;}
+</style>
+</head>
+<body>
+</body><audio id="bg-music" loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+<script>document.body.addEventListener("click", function() {
+  const music = document.getElementById("bg-music");
+  music.play();
+}, { once: true });
+</script>
+<img src="picture.jpg">
+</body>
+</html>
